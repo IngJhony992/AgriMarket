@@ -1,0 +1,9 @@
+AgriMarket | Análisis y diseño de sistemas
+Requisito: Python 3.9 o posterior. No requiere instalar paquetes.
+1. Descomprime la carpeta completa.
+2. En Windows, abre la carpeta y ejecuta iniciar.bat. Otra opción es abrir una terminal allí y ejecutar py app.py (macOS/Linux: python3 app.py).
+3. Abre http://127.0.0.1:8000 en Chrome, Edge o Firefox. Mantén abierta la terminal.
+4. Busca papa en Tunja, abre el detalle y solicita 10 kg. Ingresa como comprador.
+5. Abre una ventana privada para el productor. Acepta la solicitud. Actualiza Mis solicitudes en la ventana del comprador.
+Comprador: comprador@demo.test | Productor: productor@demo.test | Clave de ambas cuentas: Campo2026!
+La base agrimarket.sqlite se crea junto al programa en el primer arranque. Se conserva al cerrar. El catálogo es de muestra y una solicitud expresa interés sin reservar inventario. Las cuentas y claves son exclusivamente para pruebas locales. Para probar la presentación móvil, usa la vista adaptable del navegador. El servidor escucha solo en este equipo.
